@@ -1,0 +1,37 @@
+{
+ "idee": "ne pas juger les yeux quand la tête est baissée (>20°) ou tournée (>35°)",
+ "test": "303 images NITYMED notées à la main (jamais utilisées pour régler)",
+ "cnn_v2": {
+  "exactitude": 0.868,
+  "precision": 0.756,
+  "rappel": 0.992,
+  "f1": 0.858,
+  "matrice": [
+   [
+    142,
+    39
+   ],
+   [
+    1,
+    121
+   ]
+  ]
+ },
+ "cnn_v2_avec_regle_tete": {
+  "exactitude": 0.809,
+  "precision": 0.725,
+  "rappel": 0.844,
+  "f1": 0.78,
+  "matrice": [
+   [
+    142,
+    39
+   ],
+   [
+    19,
+    103
+   ]
+  ]
+ },
+ "conclusion": "18 des 24 images 'tête baissée/tournée' étaient de vrais yeux fermés (la tête tombe quand on s'endort) : la règle rate de vrais endormissements sans enlever de fausses alertes -> abandonnée"
+}

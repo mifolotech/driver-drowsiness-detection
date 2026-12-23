@@ -1,0 +1,53 @@
+{
+  "Test MRL (8 personnes jamais vues)": {
+    "exactitude": 0.9579559178743962,
+    "precision_ferme": 0.9546063202999464,
+    "rappel_ferme": 0.9703280250442358,
+    "f1_ferme": 0.9624029699628754,
+    "images": 13248,
+    "matrice": [
+      [
+        7129,
+        218
+      ],
+      [
+        339,
+        5562
+      ]
+    ]
+  },
+  "Test webcam (fin de ma séance)": {
+    "exactitude": 1.0,
+    "precision_ferme": 1.0,
+    "rappel_ferme": 1.0,
+    "f1_ferme": 1.0,
+    "images": 211,
+    "matrice": [
+      [
+        95,
+        0
+      ],
+      [
+        0,
+        116
+      ]
+    ]
+  },
+  "Test complet": {
+    "exactitude": 0.9586150531243034,
+    "precision_ferme": 0.9551765172550575,
+    "rappel_ferme": 0.9707067992475141,
+    "f1_ferme": 0.9628790403198934,
+    "images": 13459,
+    "matrice": [
+      [
+        7224,
+        218
+      ],
+      [
+        339,
+        5678
+      ]
+    ]
+  }
+}

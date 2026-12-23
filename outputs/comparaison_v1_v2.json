@@ -1,0 +1,56 @@
+{
+ "tests": {
+  "MRL": {
+   "v1": {
+    "exactitude": 0.958,
+    "precision": 0.9546,
+    "rappel": 0.9703,
+    "f1": 0.9624
+   },
+   "v2": {
+    "exactitude": 0.955,
+    "precision": 0.9703,
+    "rappel": 0.9479,
+    "f1": 0.959
+   }
+  },
+  "CEW": {
+   "v1": {
+    "exactitude": 0.9229,
+    "precision": 0.9153,
+    "rappel": 0.9257,
+    "f1": 0.9205
+   },
+   "v2": {
+    "exactitude": 0.9752,
+    "precision": 0.9798,
+    "rappel": 0.9686,
+    "f1": 0.9741
+   }
+  },
+  "Mes yeux": {
+   "v1": {
+    "exactitude": 1.0,
+    "precision": 1.0,
+    "rappel": 1.0,
+    "f1": 1.0
+   },
+   "v2": {
+    "exactitude": 1.0,
+    "precision": 1.0,
+    "rappel": 1.0,
+    "f1": 1.0
+   }
+  }
+ },
+ "taxi": {
+  "v1": {
+   "faux_fermes": 0.513,
+   "fausse_alarme_s": 11.8
+  },
+  "v2": {
+   "faux_fermes": 0.3205,
+   "fausse_alarme_s": 6.0
+  }
+ }
+}

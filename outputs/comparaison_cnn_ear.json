@@ -1,0 +1,58 @@
+{
+ "images": 303,
+ "fermes": 122,
+ "ouverts": 181,
+ "sans_visage": 1,
+ "cnn_v1": {
+  "exactitude": 0.835,
+  "precision": 0.722,
+  "rappel": 0.959,
+  "f1": 0.824,
+  "matrice": [
+   [
+    136,
+    45
+   ],
+   [
+    5,
+    117
+   ]
+  ]
+ },
+ "cnn": {
+  "exactitude": 0.868,
+  "precision": 0.756,
+  "rappel": 0.992,
+  "f1": 0.858,
+  "matrice": [
+   [
+    142,
+    39
+   ],
+   [
+    1,
+    121
+   ]
+  ]
+ },
+ "ear": {
+  "exactitude": 0.865,
+  "precision": 0.772,
+  "rappel": 0.943,
+  "f1": 0.849,
+  "matrice": [
+   [
+    147,
+    34
+   ],
+   [
+    7,
+    115
+   ]
+  ]
+ },
+ "seuils": {
+  "cnn_p_ouvert": 0.5,
+  "ear": 0.2
+ }
+}

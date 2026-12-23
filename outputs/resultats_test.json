@@ -1,0 +1,70 @@
+{
+  "Test MRL (8 personnes jamais vues)": {
+    "exactitude": 0.955012077294686,
+    "precision_ferme": 0.9703218615020204,
+    "rappel_ferme": 0.9478698788621206,
+    "f1_ferme": 0.9589644725970807,
+    "images": 13248,
+    "matrice": [
+      [
+        6964,
+        383
+      ],
+      [
+        213,
+        5688
+      ]
+    ]
+  },
+  "Test CEW (363 personnes jamais vues)": {
+    "exactitude": 0.9752066115702479,
+    "precision_ferme": 0.9797687861271677,
+    "rappel_ferme": 0.9685714285714285,
+    "f1_ferme": 0.9741379310344828,
+    "images": 726,
+    "matrice": [
+      [
+        339,
+        11
+      ],
+      [
+        7,
+        369
+      ]
+    ]
+  },
+  "Test webcam (fin de ma séance)": {
+    "exactitude": 1.0,
+    "precision_ferme": 1.0,
+    "rappel_ferme": 1.0,
+    "f1_ferme": 1.0,
+    "images": 211,
+    "matrice": [
+      [
+        95,
+        0
+      ],
+      [
+        0,
+        116
+      ]
+    ]
+  },
+  "Test complet": {
+    "exactitude": 0.9567148396193161,
+    "precision_ferme": 0.971121029141507,
+    "rappel_ferme": 0.949435318275154,
+    "f1_ferme": 0.9601557430240104,
+    "images": 14185,
+    "matrice": [
+      [
+        7398,
+        394
+      ],
+      [
+        220,
+        6173
+      ]
+    ]
+  }
+}

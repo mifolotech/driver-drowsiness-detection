@@ -1,0 +1,63 @@
+{
+  "train": {
+    "images": 63179,
+    "personnes_mrl": [
+      "s0003",
+      "s0005",
+      "s0007",
+      "s0008",
+      "s0010",
+      "s0011",
+      "s0012",
+      "s0014",
+      "s0018",
+      "s0019",
+      "s0022",
+      "s0027",
+      "s0029",
+      "s0032",
+      "s0035",
+      "s0036",
+      "s0037"
+    ],
+    "images_webcam": 984,
+    "personnes_cew": 1693,
+    "images_cew": 3386
+  },
+  "val": {
+    "images": 13778,
+    "personnes_mrl": [
+      "s0002",
+      "s0004",
+      "s0009",
+      "s0016",
+      "s0017",
+      "s0020",
+      "s0024",
+      "s0028",
+      "s0030",
+      "s0031",
+      "s0033",
+      "s0034"
+    ],
+    "images_webcam": 211,
+    "personnes_cew": 363,
+    "images_cew": 726
+  },
+  "test": {
+    "images": 14185,
+    "personnes_mrl": [
+      "s0001",
+      "s0006",
+      "s0013",
+      "s0015",
+      "s0021",
+      "s0023",
+      "s0025",
+      "s0026"
+    ],
+    "images_webcam": 211,
+    "personnes_cew": 363,
+    "images_cew": 726
+  }
+}

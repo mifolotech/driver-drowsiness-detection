@@ -1,0 +1,29 @@
+# --- Environnement Python ---
+.venv/
+__pycache__/
+*.pyc
+
+# --- Données qui ne doivent JAMAIS être publiées ---
+# MRL Eye Dataset (VSB) et CEW (NUAA, redistribution interdite) : liens dans le README
+data/raw/
+# dataset.npz / splits.npz : contiennent des images MRL et CEW
+data/processed/
+# Vidéos de test (appartiennent à leurs auteurs) : seul le fichier des crédits est publié
+data/videos/*
+!data/videos/SOURCES.md
+# Images NITYMED extraites pour la notation : on publie seulement les fichiers CSV (le corrigé)
+data/annotation/images/
+data/annotation/zooms/
+
+# --- Modèle Google (téléchargé par chacun, voir le README) ---
+models/face_landmarker.task
+
+# --- Sorties : seulement les fichiers utiles au README (images en anglais + chiffres) ---
+outputs/*.png
+!outputs/comparaison_cnn_ear.png
+!outputs/matrice_confusion.png
+outputs/demo_v1.mp4
+
+# --- Fichiers temporaires ---
+outputs/demo_sans_son.mp4
+outputs/demo_son.wav
